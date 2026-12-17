@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sumera 👋
 
-<!--
-**sumera-sulaiman/sumera-sulaiman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Environmental Science MSc graduate (Linköping University) with a civil engineering background. I turn sustainability data into clear, decision-ready insights.
 
-Here are some ideas to get you started:
+🌱 Focus areas: sustainability reporting (CSRD/ESRS), carbon accounting, circularity and GIS  
+🛠️ Tools: Python · Power BI · QGIS · openLCA · Excel  
+📍 Linköping, Sweden · open to roles across Europe, the Middle East and Singapore
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Master's thesis
+**Circular design of a propane heat pump** at Bosch Thermoteknik AB
+
+## 🌍 Carbon and climate
+- **Axfood Scope 1 to 3 emissions inventory** (Excel)
+- **SSAB science-based target pathway** (SBTi, Excel)
+- **Steel flask product carbon footprint** (openLCA)
+
+## 📊 Data and GIS
+- **Swedish EU ETS emissions analysis** (Python, Kaggle notebook)
+- **EU ETS emissions dashboard** (Power BI)
+- **Climate risk map of flooding in Norrköping** (QGIS)
+
+## ♻️ Reporting and circularity
+- **Waste reporting gap check, Electrolux vs Husqvarna** (GRI 306 and ESRS E5)
+- **EU packaging waste dashboard** (Excel)
+- *Coming soon* a double materiality assessment
+
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/sumera-sulaiman/)
