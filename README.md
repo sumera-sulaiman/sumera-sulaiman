@@ -13,7 +13,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 ## 🔭 Currently
 - Working on a double materiality assessment of a fashion company
 - Learning pandas for sustainability data
-- Learning Swedish, one word at a time 🇸🇪
+- Learning Swedish, one word at a time 📚
 
 ## 🎓 Master's thesis
 **Circular design of a propane heat pump** at Bosch Thermoteknik AB
