@@ -1,10 +1,19 @@
+![Sumera's Sustainability Facts banner](github_banner.png)
+
 # Hi, I'm Sumera 👋
 
 Environmental Science MSc graduate (Linköping University) with a civil engineering background. I turn sustainability data into clear, decision-ready insights.
 
-🌱 Focus areas: sustainability reporting (CSRD/ESRS), carbon accounting, circularity and GIS  
-🛠️ Tools: Python · Power BI · QGIS · openLCA · Excel  
+🌱 Focus areas: sustainability reporting (CSRD/ESRS), carbon accounting, circularity and GIS
+
+🛠️ Tools: Python · Power BI · QGIS · openLCA · Excel
+
 📍 Linköping, Sweden · open to roles across Europe, the Middle East and Singapore
+
+## 🔭 Currently
+- Working on a double materiality assessment of a fashion company
+- Learning pandas for sustainability data
+- Learning Swedish, one word at a time 🇸🇪
 
 ## 🎓 Master's thesis
 **Circular design of a propane heat pump** at Bosch Thermoteknik AB
@@ -22,6 +31,8 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 ## ♻️ Reporting and circularity
 - **Waste reporting gap check, Electrolux vs Husqvarna** (GRI 306 and ESRS E5)
 - **EU packaging waste dashboard** (Excel)
-- *Coming soon* a double materiality assessment
+
+## 🚪 Off the spreadsheet
+I write *Behind the Door*, an illustrated LinkedIn series on everyday sustainability habits in Sweden.
 
 📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/sumera-sulaiman/)
