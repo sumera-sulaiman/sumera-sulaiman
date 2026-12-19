@@ -11,7 +11,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 📍 Linköping, Sweden · open to roles across Europe, the Middle East and Singapore
 
 ## 🔭 Currently
-- Working on a double materiality assessment of a fashion company
+- Building my portfolio website from scratch
 - Learning pandas for sustainability data
 - Learning Swedish, one word at a time 📚
 
@@ -28,6 +28,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 - **[Climate risk map of flooding in Norrköping](https://github.com/sumera-sulaiman/norrkoping-cloudburst-flood-risk)** (QGIS)
 
 ## ♻️ Reporting and circularity
+- **[H&M double materiality assessment](https://github.com/sumera-sulaiman/hm-double-materiality)** (CSRD and ESRS)
 - **Waste reporting gap check, Electrolux vs Husqvarna** (GRI 306 and ESRS E5)
 - **EU packaging waste dashboard** (Excel)
 
