@@ -19,7 +19,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 **Circular design of a propane heat pump** at Bosch Thermoteknik AB
 
 ## 🌍 Carbon and climate
-- **Axfood Scope 1 to 3 emissions inventory** (Excel)
+- **[Axfood Scope 1 to 3 emissions inventory](https://github.com/sumera-sulaiman/axfood-scope1-3-inventory)** (Excel)
 - **[SSAB science-based target pathway](https://github.com/sumera-sulaiman/ssab-sbti-target-pathway)** (SBTi, Excel)
 - **[Steel flask product carbon footprint](https://github.com/sumera-sulaiman/steel-flask-carbon-footprint)** (openLCA)
 
@@ -30,7 +30,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 ## ♻️ Reporting and circularity
 - **[H&M double materiality assessment](https://github.com/sumera-sulaiman/hm-double-materiality)** (CSRD and ESRS)
 - **[Waste reporting gap check, Electrolux vs Husqvarna](https://github.com/sumera-sulaiman/waste-reporting-gri306-esrs-e5)** (GRI 306 and ESRS E5)
-- **EU packaging waste dashboard** (Excel)
+- **[EU packaging waste dashboard](https://github.com/sumera-sulaiman/eu-packaging-waste-dashboard)** (Excel)
 
 ## 🚪 Off the spreadsheet
 I write *Behind the Door*, an illustrated LinkedIn series on everyday sustainability habits in Sweden.
