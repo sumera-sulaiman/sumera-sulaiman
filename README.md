@@ -25,7 +25,6 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 
 ## 📊 Data and GIS
 - **[Sweden's EU ETS emissions by sector](https://github.com/sumera-sulaiman/sweden-eu-ets-emissions)** (Python, Power BI)
-- **EU ETS emissions dashboard** (Power BI)
 - **[Climate risk map of flooding in Norrköping](https://github.com/sumera-sulaiman/norrkoping-cloudburst-flood-risk)** (QGIS)
 
 ## ♻️ Reporting and circularity
