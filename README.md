@@ -11,8 +11,9 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 📍 Linköping, Sweden · open to roles across the Nordics, Europe, the Middle East and Singapore
 
 ## 🔭 Currently
+- Learning data analytics for sustainability (IBM SkillsBuild)
+- Using Python on sustainability data
 - Building my portfolio website from scratch
-- Learning pandas for sustainability data
 - Learning Swedish, one word at a time 📚
 
 ## 🎓 Master's thesis
