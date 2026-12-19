@@ -17,7 +17,10 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 - Learning Swedish, one word at a time 📚
 
 ## 🎓 Master's thesis
-**Circular design of a propane heat pump** at Bosch Thermoteknik AB
+**Circular design of a propane heat pump** at Bosch Thermoteknik AB · Grade A
+- What makes components easier or harder to repair and remanufacture
+- Methods: disassembly pathway analysis, EN 45553, DSM and QFDE
+- 📄 [Read the full thesis (PDF)](<Master_Thesis_Public_Version_Sumera Sulaiman S.pdf>)
 
 ## 🌍 Carbon and climate
 - **[Axfood Scope 1 to 3 emissions inventory](https://github.com/sumera-sulaiman/axfood-scope1-3-inventory)** (Excel)
@@ -33,7 +36,15 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 - **[Waste reporting gap check, Electrolux vs Husqvarna](https://github.com/sumera-sulaiman/waste-reporting-gri306-esrs-e5)** (GRI 306 and ESRS E5)
 - **[EU packaging waste dashboard](https://github.com/sumera-sulaiman/eu-packaging-waste-dashboard)** (Excel)
 
+## 📜 Certifications
+- **McKinsey.org Forward Program** · McKinsey.org · 2026
+- **Fundamentals of Sustainability and Technology** · IBM · 2026
+- **Python** · Kaggle · 2026
+- **Becoming a Climate Champion** · UNITAR · 2025
+- **GIS for Climate Action** and **ArcGIS** courses · Esri · 2023–2024
+
 ## 🚪 Off the spreadsheet
-I write *Behind the Door*, an illustrated LinkedIn series on everyday sustainability habits in Sweden.
+- Writing about sustainability on LinkedIn as I explore the field
+- *Behind the Door*, an illustrated series on everyday sustainability habits in Sweden
 
 📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/sumera-sulaiman/)
