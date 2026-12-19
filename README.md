@@ -21,7 +21,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 ## 🌍 Carbon and climate
 - **Axfood Scope 1 to 3 emissions inventory** (Excel)
 - **[SSAB science-based target pathway](https://github.com/sumera-sulaiman/ssab-sbti-target-pathway)** (SBTi, Excel)
-- **Steel flask product carbon footprint** (openLCA)
+- **[Steel flask product carbon footprint](https://github.com/sumera-sulaiman/steel-flask-carbon-footprint)** (openLCA)
 
 ## 📊 Data and GIS
 - **[Sweden's EU ETS emissions by sector](https://github.com/sumera-sulaiman/sweden-eu-ets-emissions)** (Python, Power BI)
