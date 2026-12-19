@@ -24,7 +24,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 - **Steel flask product carbon footprint** (openLCA)
 
 ## 📊 Data and GIS
-- **Swedish EU ETS emissions analysis** (Python, Kaggle notebook)
+- **[Sweden's EU ETS emissions by sector](https://github.com/sumera-sulaiman/sweden-eu-ets-emissions)** (Python, Power BI)
 - **EU ETS emissions dashboard** (Power BI)
 - **Climate risk map of flooding in Norrköping** (QGIS)
 
