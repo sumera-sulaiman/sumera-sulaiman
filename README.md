@@ -8,7 +8,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 
 🛠️ Tools: Python · Power BI · QGIS · openLCA · Excel
 
-📍 Linköping, Sweden · open to roles across Europe, the Middle East and Singapore
+📍 Linköping, Sweden · open to roles across the Nordics, Europe, the Middle East and Singapore
 
 ## 🔭 Currently
 - Building my portfolio website from scratch
@@ -20,7 +20,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 
 ## 🌍 Carbon and climate
 - **Axfood Scope 1 to 3 emissions inventory** (Excel)
-- **SSAB science-based target pathway** (SBTi, Excel)
+- **[SSAB science-based target pathway](https://github.com/sumera-sulaiman/ssab-sbti-target-pathway)** (SBTi, Excel)
 - **Steel flask product carbon footprint** (openLCA)
 
 ## 📊 Data and GIS
@@ -29,7 +29,7 @@ Environmental Science MSc graduate (Linköping University) with a civil engineer
 
 ## ♻️ Reporting and circularity
 - **[H&M double materiality assessment](https://github.com/sumera-sulaiman/hm-double-materiality)** (CSRD and ESRS)
-- **Waste reporting gap check, Electrolux vs Husqvarna** (GRI 306 and ESRS E5)
+- **[Waste reporting gap check, Electrolux vs Husqvarna](https://github.com/sumera-sulaiman/waste-reporting-gri306-esrs-e5)** (GRI 306 and ESRS E5)
 - **EU packaging waste dashboard** (Excel)
 
 ## 🚪 Off the spreadsheet
